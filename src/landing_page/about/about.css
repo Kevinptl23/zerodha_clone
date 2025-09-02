@@ -1,0 +1,14 @@
+p{
+    font-size: 1rem;
+    line-height: 2;
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+
+p a{
+    color: #387Ed1;
+}
+
+.para{
+    font-size: 5px;
+}
